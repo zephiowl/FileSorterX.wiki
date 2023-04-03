@@ -37,5 +37,8 @@ After downloading the application you will need to map it to your "path" environ
 2. Navigate to the directory FileSorterX is located in with cd/pwd/ls
 3. Type something along the lines of this `sudo cp FileSorterX_<version>_x86_64-unknown-linux-gnu /usr/bin/filesorterx`
 
+## Older FileSorterX version
+Depending on the version you've used in the past (v1.1.0+) you may be able to install the new version of filesorterx from within filesorterx itself. In version 1.1.0 we added the ability for the application to self update. All you need to do to update filesorterx is run this command `filesorterx update` and it'll pull the latest version from this github repo.
+
 # Verifying the install
 Once installed you should verify that the package has been installed correctly. You can do this by opening a terminal/cmd window and typing `filesorterx --help` if a help menu appears then great! It worked and you can use the application. If not- something went wrong. Please ensure you followd all the steps above or open an issue here on GitHub
