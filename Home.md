@@ -5,6 +5,6 @@ Please navigate using the sidebar on the right
 
 # Cli application
 - [FileSorterX Telemetry](https://github.com/Xanthus58/FileSorterX/wiki/FileSorterX-Telemetry)
-- [Instillation](https://github.com/Xanthus58/FileSorterX/wiki/Installing-FileSorterX)
+- [installation](https://github.com/Xanthus58/FileSorterX/wiki/Installing-FileSorterX)
 
 # Library
